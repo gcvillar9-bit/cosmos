@@ -2,15 +2,15 @@
 
 This pass looked at every saved view, fixed what was wrong, and added the things a visitor expects to find.
 
-**Live site:** https://gcvillar9-bit.github.io/my-third-repo/ (updates when the pull request is merged into `main`).
+**Live site:** https://gcvillar9-bit.github.io/cosmos/ (updates when the pull request is merged into `main`).
 
 ## Fixed
 
 - **Io and Titan.** Io showed as a black disc with glowing dots and Titan's ground was black: both colour maps had
-  been built wrong. [Io](https://gcvillar9-bit.github.io/my-third-repo/#b=io) is now its pale yellow self.
+  been built wrong. [Io](https://gcvillar9-bit.github.io/cosmos/#b=io) is now its pale yellow self.
 - **Grid pattern on planets.** On the two lowest quality settings Mars, Earth and the deep-time Earth showed a
-  regular lattice from orbit. Gone: [Mars](https://gcvillar9-bit.github.io/my-third-repo/#b=mars),
-  [Pangaea](https://gcvillar9-bit.github.io/my-third-repo/#b=earth-pangaea-250ma).
+  regular lattice from orbit. Gone: [Mars](https://gcvillar9-bit.github.io/cosmos/#b=mars),
+  [Pangaea](https://gcvillar9-bit.github.io/cosmos/#b=earth-pangaea-250ma).
 - **Slow machines.** The automatic resolution drop never engaged below about four frames a second, and the quality
   you picked was forgotten on reload. Both fixed, and quality now lowers itself when the frame rate stays poor.
 - **Clutter.** No more star names over a daylit sky or far-away black holes named in every view; labels no longer
@@ -28,15 +28,15 @@ This pass looked at every saved view, fixed what was wrong, and added the things
   Holes, Stars and the Galaxy.
 - **Click a world** to select it, double-click to fly there, and **Land** to fly down and walk on it. The HUD shows
   latitude, longitude and height, with Walk and Take off buttons.
-- **Comets**: [Halley in 1986](https://gcvillar9-bit.github.io/my-third-repo/#b=halley-1986),
-  [Hale-Bopp in 1997](https://gcvillar9-bit.github.io/my-third-repo/#b=hale-bopp-1997),
-  [Halley's nucleus](https://gcvillar9-bit.github.io/my-third-repo/#b=halley-nucleus) and
-  [NEOWISE in the sky](https://gcvillar9-bit.github.io/my-third-repo/#b=neowise-2020-sky).
-- **Spacecraft**: the [International Space Station](https://gcvillar9-bit.github.io/my-third-repo/#b=iss-over-earth),
-  [Hubble](https://gcvillar9-bit.github.io/my-third-repo/#b=hubble-over-earth),
-  [Webb at L2](https://gcvillar9-bit.github.io/my-third-repo/#b=jwst-l2),
-  [Voyager 1 looking back at the Sun](https://gcvillar9-bit.github.io/my-third-repo/#b=voyager1-looking-back) and
-  [New Horizons](https://gcvillar9-bit.github.io/my-third-repo/#b=new-horizons); search also finds Voyager 2 and
+- **Comets**: [Halley in 1986](https://gcvillar9-bit.github.io/cosmos/#b=halley-1986),
+  [Hale-Bopp in 1997](https://gcvillar9-bit.github.io/cosmos/#b=hale-bopp-1997),
+  [Halley's nucleus](https://gcvillar9-bit.github.io/cosmos/#b=halley-nucleus) and
+  [NEOWISE in the sky](https://gcvillar9-bit.github.io/cosmos/#b=neowise-2020-sky).
+- **Spacecraft**: the [International Space Station](https://gcvillar9-bit.github.io/cosmos/#b=iss-over-earth),
+  [Hubble](https://gcvillar9-bit.github.io/cosmos/#b=hubble-over-earth),
+  [Webb at L2](https://gcvillar9-bit.github.io/cosmos/#b=jwst-l2),
+  [Voyager 1 looking back at the Sun](https://gcvillar9-bit.github.io/cosmos/#b=voyager1-looking-back) and
+  [New Horizons](https://gcvillar9-bit.github.io/cosmos/#b=new-horizons); search also finds Voyager 2 and
   the Pioneers.
 - **Touch screens and gamepads**: drag to look, pinch to fly, an on-screen stick; or sticks and triggers on a pad.
 - **Controls panel** (`?`) with every key by theme and the data credits; switches for orbit lines (`Shift`+`O`)

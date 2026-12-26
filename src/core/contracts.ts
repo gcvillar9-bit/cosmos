@@ -1072,7 +1072,7 @@ export interface AppEnv {
   perf: boolean;
   /** ?seed= (default 1). */
   seed: number;
-  /** import.meta.env.BASE_URL, e.g. '/my-third-repo/'. */
+  /** import.meta.env.BASE_URL, e.g. '/cosmos/'. */
   baseUrl: string;
   /** Full query parameters. */
   params: URLSearchParams;

@@ -5,7 +5,7 @@ at their true sizes that glow when lit from behind, a granulated Sun with a real
 belts (hundreds of thousands of bodies moving on their true orbits), and a solar-eclipse finder that puts you on the
 ground for totality.
 
-**Live site:** https://gcvillar9-bit.github.io/my-third-repo/
+**Live site:** https://gcvillar9-bit.github.io/cosmos/
 
 The site updates once the Phase 3 pull request is merged into `main` (the deploy runs automatically). It needs a
 browser with WebGL2.
@@ -14,14 +14,14 @@ browser with WebGL2.
 
 Open a link and give it a few seconds for textures to arrive.
 
-| Link                                                                                             | What to look for                                                                                                                                                                                                              |
-| ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Saturn backlit](https://gcvillar9-bit.github.io/my-third-repo/#b=saturn-backlit-2013-07-19)     | 19 July 2013, from inside Saturn's shadow (the day Cassini photographed Earth from here). The rings glow from behind: the dusty outer rings light up, the dense B ring stays darker, and the planet is a black disk.          |
-| [Io's shadow on Jupiter](https://gcvillar9-bit.github.io/my-third-repo/#b=jupiter-io-shadow)     | 29 January 2026: the small black shadow of the moon Io crossing Jupiter's cloud bands. Speed up time to watch it move and the bands drift.                                                                                    |
-| [Uranus's rings](https://gcvillar9-bit.github.io/my-third-repo/#b=uranus-rings)                  | The thin dark rings of Uranus, tipped on their side like the planet. The outer (epsilon) ring is the clearly visible one.                                                                                                     |
-| [The Sun up close](https://gcvillar9-bit.github.io/my-third-repo/#b=sun-closeup)                 | Skimming 3% above the Sun's surface: a boiling pattern of granules (each about the size of France) over larger cells, and the darker edge of the disk. It looks white because that is the Sun's true colour without a filter. |
-| [Asteroid belt](https://gcvillar9-bit.github.io/my-third-repo/#b=asteroid-belt-3au)              | Inside the main belt, 3 AU from the Sun and a little above it, looking along the direction the asteroids travel: thousands of asteroids as faint dots (more on higher quality settings).                                      |
-| [Total eclipse, Luxor 2027](https://gcvillar9-bit.github.io/my-third-repo/#b=eclipse-2027-luxor) | Standing in Luxor, Egypt, on 2 August 2027 at mid-eclipse: the black Moon covers the Sun, the pearly corona with its streamers appears, the sky goes dark and stars come out.                                                 |
+| Link                                                                                      | What to look for                                                                                                                                                                                                              |
+| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Saturn backlit](https://gcvillar9-bit.github.io/cosmos/#b=saturn-backlit-2013-07-19)     | 19 July 2013, from inside Saturn's shadow (the day Cassini photographed Earth from here). The rings glow from behind: the dusty outer rings light up, the dense B ring stays darker, and the planet is a black disk.          |
+| [Io's shadow on Jupiter](https://gcvillar9-bit.github.io/cosmos/#b=jupiter-io-shadow)     | 29 January 2026: the small black shadow of the moon Io crossing Jupiter's cloud bands. Speed up time to watch it move and the bands drift.                                                                                    |
+| [Uranus's rings](https://gcvillar9-bit.github.io/cosmos/#b=uranus-rings)                  | The thin dark rings of Uranus, tipped on their side like the planet. The outer (epsilon) ring is the clearly visible one.                                                                                                     |
+| [The Sun up close](https://gcvillar9-bit.github.io/cosmos/#b=sun-closeup)                 | Skimming 3% above the Sun's surface: a boiling pattern of granules (each about the size of France) over larger cells, and the darker edge of the disk. It looks white because that is the Sun's true colour without a filter. |
+| [Asteroid belt](https://gcvillar9-bit.github.io/cosmos/#b=asteroid-belt-3au)              | Inside the main belt, 3 AU from the Sun and a little above it, looking along the direction the asteroids travel: thousands of asteroids as faint dots (more on higher quality settings).                                      |
+| [Total eclipse, Luxor 2027](https://gcvillar9-bit.github.io/cosmos/#b=eclipse-2027-luxor) | Standing in Luxor, Egypt, on 2 August 2027 at mid-eclipse: the black Moon covers the Sun, the pearly corona with its streamers appears, the sky goes dark and stars come out.                                                 |
 
 **Watch the belt move.** In the asteroid belt view press `.` a few times to speed up time (`,` slows it down, `P`
 pauses). Inner asteroids overtake outer ones, and the Trojans stay locked 60 degrees ahead of and behind Jupiter. The
@@ -37,7 +37,7 @@ from the current date in the app. Picking one puts you on the ground where it is
 ## Checking performance
 
 Add `?perf=1` before the `#`, for example
-https://gcvillar9-bit.github.io/my-third-repo/?perf=1#b=asteroid-belt-3au . A small panel shows frames per second
+https://gcvillar9-bit.github.io/cosmos/?perf=1#b=asteroid-belt-3au . A small panel shows frames per second
 and GPU time. Please try it on `asteroid-belt-3au`, `saturn-backlit-2013-07-19` and `sun-closeup` and report anything
 under 60 fps on the default (medium) preset. `?q=low` or `?q=high` picks another quality preset (the belt has 60k
 points on low, 150k on medium and 400k on ultra).

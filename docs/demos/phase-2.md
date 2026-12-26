@@ -5,7 +5,7 @@ you can walk and jump with the right gravity, and Earth, Mars, Venus and Titan h
 blue skies on Earth, a butterscotch sky with a blue sunset on Mars, and a hero Earth with ocean glint, city lights,
 clouds and cloud shadows.
 
-**Live site:** https://gcvillar9-bit.github.io/my-third-repo/
+**Live site:** https://gcvillar9-bit.github.io/cosmos/
 
 The site updates once the Phase 2 pull request is merged into `main` (the deploy runs automatically). It needs a
 browser with WebGL2. You now start 400 km above Earth at the dawn line, at the current date and time.
@@ -14,16 +14,16 @@ browser with WebGL2. You now start 400 km above Earth at the dawn line, at the c
 
 Open a link and give it a few seconds: terrain and textures stream in while you watch.
 
-| Link                                                                                       | What to look for                                                                                                                                                                           |
-| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Earth at dawn](https://gcvillar9-bit.github.io/my-third-repo/#b=earth-dawn-400km)         | The new start view: from 400 km just inside the night side, looking along the dawn line. A thin blue glow sits on the curved horizon; the lighting follows the real time of day.           |
-| [Orbital sunrise](https://gcvillar9-bit.github.io/my-third-repo/#b=earth-sunrise-400km)    | The Sun rising over the Atlantic seen from 400 km above Pennsylvania (20 March 2026): the Sun above the curved limb, a coloured band of air, the sunlit ocean strip, the night side below. |
-| [Earth's limb](https://gcvillar9-bit.github.io/my-third-repo/#b=earth-limb-400km)          | Sunlit Earth from 400 km: clouds and oceans below, the blue atmosphere fading into black space on the horizon.                                                                             |
-| [City lights](https://gcvillar9-bit.github.io/my-third-repo/#b=earth-night-lights)         | Europe at night from 2000 km: warm orange city lights; clouds dim them where they pass over.                                                                                               |
-| [Himalaya](https://gcvillar9-bit.github.io/my-third-repo/#b=earth-himalaya)                | 7.5 km above western Tibet looking south across the Kailash range: real elevation data with added fine detail and haze in the distance.                                                    |
-| [Moon from low orbit](https://gcvillar9-bit.github.io/my-third-repo/#b=moon-low-orbit)     | 50 km above the Moon with a low Sun: cratered terrain everywhere, darkening towards the day-night line ahead.                                                                              |
-| [Apollo 11 site](https://gcvillar9-bit.github.io/my-third-repo/#b=apollo11-2m)             | Standing at Tranquility Base: grey regolith, a black sky, the low Sun in the east and Earth high in the west. You start in walk mode: try walking and jumping.                             |
-| [Sunset at Gale crater](https://gcvillar9-bit.github.io/my-third-repo/#b=mars-gale-sunset) | Standing on Mars where Curiosity explores: the small Sun 3 degrees above the horizon inside a blue glow, the rest of the sky butterscotch. You start in walk mode on the crater floor.     |
+| Link                                                                                | What to look for                                                                                                                                                                           |
+| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Earth at dawn](https://gcvillar9-bit.github.io/cosmos/#b=earth-dawn-400km)         | The new start view: from 400 km just inside the night side, looking along the dawn line. A thin blue glow sits on the curved horizon; the lighting follows the real time of day.           |
+| [Orbital sunrise](https://gcvillar9-bit.github.io/cosmos/#b=earth-sunrise-400km)    | The Sun rising over the Atlantic seen from 400 km above Pennsylvania (20 March 2026): the Sun above the curved limb, a coloured band of air, the sunlit ocean strip, the night side below. |
+| [Earth's limb](https://gcvillar9-bit.github.io/cosmos/#b=earth-limb-400km)          | Sunlit Earth from 400 km: clouds and oceans below, the blue atmosphere fading into black space on the horizon.                                                                             |
+| [City lights](https://gcvillar9-bit.github.io/cosmos/#b=earth-night-lights)         | Europe at night from 2000 km: warm orange city lights; clouds dim them where they pass over.                                                                                               |
+| [Himalaya](https://gcvillar9-bit.github.io/cosmos/#b=earth-himalaya)                | 7.5 km above western Tibet looking south across the Kailash range: real elevation data with added fine detail and haze in the distance.                                                    |
+| [Moon from low orbit](https://gcvillar9-bit.github.io/cosmos/#b=moon-low-orbit)     | 50 km above the Moon with a low Sun: cratered terrain everywhere, darkening towards the day-night line ahead.                                                                              |
+| [Apollo 11 site](https://gcvillar9-bit.github.io/cosmos/#b=apollo11-2m)             | Standing at Tranquility Base: grey regolith, a black sky, the low Sun in the east and Earth high in the west. You start in walk mode: try walking and jumping.                             |
+| [Sunset at Gale crater](https://gcvillar9-bit.github.io/cosmos/#b=mars-gale-sunset) | Standing on Mars where Curiosity explores: the small Sun 3 degrees above the horizon inside a blue glow, the rest of the sky butterscotch. You start in walk mode on the crater floor.     |
 
 **The descent.** Open "Moon from low orbit", point the view down with the mouse and fly forwards (`W`, hold for
 speed, the wheel changes speed). Terrain keeps refining all the way down; there is no switch or loading screen.
@@ -43,7 +43,7 @@ All Phase 1 controls still work (`/` search, `O` orbit, `,` `.` time, `L` copy l
 
 ## Checking performance
 
-Add `?perf=1` before the `#`, for example https://gcvillar9-bit.github.io/my-third-repo/?perf=1#b=apollo11-2m . A
+Add `?perf=1` before the `#`, for example https://gcvillar9-bit.github.io/cosmos/?perf=1#b=apollo11-2m . A
 small panel shows frames per second and GPU time. Please try it on `earth-dawn-400km`, `apollo11-2m` and
 `mars-gale-sunset` and report anything under 60 fps on the default (medium) preset. `?q=low` or `?q=high` picks
 another quality preset (also in the settings panel).

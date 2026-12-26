@@ -46,15 +46,15 @@ describe('URL state', () => {
     expect(parseHash('#p=1,2&q=a,b,c,d')).toEqual({});
     expect(formatHash({})).toBe('');
     const url = shareUrl(
-      { origin: 'https://x.io', pathname: '/my-third-repo/', search: '?test=1&q=potato&b=earth&debug' },
+      { origin: 'https://x.io', pathname: '/cosmos/', search: '?test=1&q=potato&b=earth&debug' },
       { b: 'saturn' },
     );
-    expect(url).toBe('https://x.io/my-third-repo/?q=potato&debug=#b=saturn');
+    expect(url).toBe('https://x.io/cosmos/?q=potato&debug=#b=saturn');
   });
 
   it('parses the boot environment', () => {
-    const env = parseEnv('?test=1&q=potato&seed=7&perf=1', '/my-third-repo/');
-    expect(env).toMatchObject({ test: true, debug: false, perf: true, seed: 7, baseUrl: '/my-third-repo/' });
+    const env = parseEnv('?test=1&q=potato&seed=7&perf=1', '/cosmos/');
+    expect(env).toMatchObject({ test: true, debug: false, perf: true, seed: 7, baseUrl: '/cosmos/' });
     expect(parseEnv('?debug', '/').debug).toBe(true);
   });
 });
@@ -63,7 +63,7 @@ describe('UrlSync (P4-P: no snap back to an applied bookmark)', () => {
   function fakeHost(hash: string) {
     let onChange: () => void = () => {};
     const host = {
-      location: { hash, pathname: '/my-third-repo/', search: '', origin: 'http://x' },
+      location: { hash, pathname: '/cosmos/', search: '', origin: 'http://x' },
       history: {
         state: null,
         replaceState: (_d: unknown, _u: string, url?: string | null) => {

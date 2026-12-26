@@ -8,7 +8,8 @@ import { defineConfig, devices } from '@playwright/test';
  * Set E2E_SERVER=dev for a faster local loop on the Vite dev server.
  */
 const PORT = Number(process.env.E2E_PORT ?? 4173);
-const BASE_PATH = '/my-third-repo/';
+// Same rule as vite.config.ts: CI builds for the repository's own name.
+const BASE_PATH = `/${process.env.GITHUB_REPOSITORY?.split('/')[1] ?? 'cosmos'}/`;
 const HOST = '127.0.0.1';
 const useDevServer = process.env.E2E_SERVER === 'dev' && !process.env.CI;
 // Optional browser binary for machines whose pre-installed Chromium is not the build this

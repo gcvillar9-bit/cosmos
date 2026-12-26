@@ -17,7 +17,7 @@
 | Rendering  | Camera-relative: the three.js camera sits at the origin and only rotates. Renderables set `object.position = Float32(view.toCamera(frame, local))` each frame, and orient body-fixed meshes with `view.frameQuat(frame)`. |
 | Depth      | Log depth, near `CAMERA_NEAR` = 0.05 m, far `CAMERA_FAR` = 1e27 m. Every custom shader includes `src/render/chunks/depth.glsl`.                                                                                           |
 | Light      | Shaders output L[cd/m²] × `uExposure`. Exposure = 1 / (1.2 · 2^EV100). Bookmarks carry `ev` for tests.                                                                                                                    |
-| Assets     | Paths are relative to `public/` (`data/<m>/x.bin`). `AssetLoader` prefixes `import.meta.env.BASE_URL` (`/my-third-repo/`).                                                                                                |
+| Assets     | Paths are relative to `public/` (`data/<m>/x.bin`). `AssetLoader` prefixes `import.meta.env.BASE_URL` (`/cosmos/`).                                                                                                       |
 
 ## Module lifecycle
 
@@ -113,7 +113,7 @@ It exists only with `?test=1` (or in dev). In test mode rAF is disabled, time is
 
 `stats().tiles` counts resident terrain tiles (`terrainStats().tiles`, wired by the app since Phase 2).
 
-URL contract: `?test=1&q=potato&b=<bookmark>&t=<ISO>&ev=<EV>&seed=1` at 480×270. In specs, use `page.goto('?test=1&...')` without a leading slash so the URL resolves under `/my-third-repo/`.
+URL contract: `?test=1&q=potato&b=<bookmark>&t=<ISO>&ev=<EV>&seed=1` at 480×270. In specs, use `page.goto('?test=1&...')` without a leading slash so the URL resolves under `/cosmos/`.
 
 ## Open requests (Phases 2 and later)
 

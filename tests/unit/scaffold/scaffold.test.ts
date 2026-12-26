@@ -24,7 +24,9 @@ describe('scaffold', () => {
   it('serves under the GitHub Pages subpath by default', () => {
     const base = (viteConfig as { base?: string }).base;
     expect(base).toMatch(/^\/.+\/$/);
-    if (!process.env.BASE) expect(base).toBe('/my-third-repo/');
+    // CI builds for the repository's own name, so a fork or a rename moves the site with it.
+    const repo = process.env.GITHUB_REPOSITORY?.split('/')[1] ?? 'cosmos';
+    if (!process.env.BASE) expect(base).toBe(`/${repo}/`);
   });
 
   it('exposes the settled contract constants', () => {

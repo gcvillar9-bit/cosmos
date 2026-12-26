@@ -5,7 +5,7 @@ star and galaxy catalogues place everything that can be known; physically motiva
 in the rest and are labelled "simulated" or "approximate". Everything renders live in WebGL2 at true scale, with
 real luminances and an automatic exposure, like a camera.
 
-**Live:** https://gcvillar9-bit.github.io/my-third-repo/ (any current browser with WebGL2; best on a desktop or laptop, usable on tablets and phones)
+**Live:** https://gcvillar9-bit.github.io/cosmos/ (any current browser with WebGL2; best on a desktop or laptop, usable on tablets and phones)
 
 New here? Press **Tours** (top right) for _Cosmic Zoom_, a three-minute guided flight from the Apollo 11 boot
 prints to the largest structures in the universe and back home, or one of four other tours. Press **Explore** to
@@ -180,7 +180,7 @@ Requires Node 22 and pnpm 10.
 
 ```sh
 pnpm install
-pnpm dev            # http://localhost:5173/my-third-repo/
+pnpm dev            # http://localhost:5173/cosmos/
 pnpm verify         # typecheck, unit tests, production build, size guard
 pnpm e2e            # headless Playwright smoke tests (Chromium)
 ```
@@ -188,7 +188,7 @@ pnpm e2e            # headless Playwright smoke tests (Chromium)
 Processed assets are committed under `public/`, so CI never downloads anything. To rebuild them, run
 `pnpm assets:fetch` first (about 135 MB into `.cache/`), then `pnpm assets:build && pnpm credits`.
 `pnpm contact-sheet` tiles the e2e screenshots in `artifacts/` into one review image.
-`pnpm build && pnpm preview` serves the production build under the same `/my-third-repo/` subpath as GitHub Pages.
+`pnpm build && pnpm preview` serves the production build under the same `/cosmos/` subpath as GitHub Pages.
 
 Useful URL parameters: `#b=<bookmark>` opens a saved view, `?tour=cosmic-zoom` starts the tour, `?ui=0` hides the
 interface, `?debug` shows the developer panel.

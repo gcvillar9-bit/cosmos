@@ -80,7 +80,7 @@ if (existsSync(indexHtml)) {
   for (const m of html.matchAll(/<script[^>]+type="module"[^>]+src="([^"]+)"/g)) urls.add(m[1]);
   for (const m of html.matchAll(/<link[^>]+rel="modulepreload"[^>]+href="([^"]+)"/g)) urls.add(m[1]);
   for (const url of urls) {
-    // Strip the base path (e.g. /my-third-repo/) to map the URL onto dist/.
+    // Strip the base path (e.g. /cosmos/) to map the URL onto dist/.
     const idx = url.indexOf('assets/');
     const file = join(distDir, idx >= 0 ? url.slice(idx) : url.replace(/^\/+/, ''));
     if (!existsSync(file)) {

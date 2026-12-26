@@ -2,14 +2,14 @@ import { defineConfig } from 'vite';
 
 /**
  * Public base path. GitHub Pages serves the site from /<repo>/.
- * Priority: env BASE > GITHUB_REPOSITORY (CI) > '/my-third-repo/'.
+ * Priority: env BASE > GITHUB_REPOSITORY (CI) > '/cosmos/'.
  * Runtime asset URLs must always go through import.meta.env.BASE_URL.
  */
 function resolveBase(): string {
   const fromEnv = process.env.BASE;
   if (fromEnv) return fromEnv.endsWith('/') ? fromEnv : `${fromEnv}/`;
   const repo = process.env.GITHUB_REPOSITORY?.split('/')[1];
-  return repo ? `/${repo}/` : '/my-third-repo/';
+  return repo ? `/${repo}/` : '/cosmos/';
 }
 
 export default defineConfig({

@@ -12,7 +12,7 @@ import { sliceFields, type SliceFields } from './fields';
 import { bakeZonalClouds } from './zonal-clouds';
 
 export interface PaleoBakeConfig {
-  /** URL of a map with '{age}' for the zero-padded age, e.g. '/my-third-repo/data/paleo/dem/{age}.png'. */
+  /** URL of a map with '{age}' for the zero-padded age, e.g. '/cosmos/data/paleo/dem/{age}.png'. */
   demUrl: string;
   moistureUrl: string;
   elevationScaleM: number;

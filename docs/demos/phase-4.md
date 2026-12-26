@@ -5,20 +5,20 @@ Milky Way from outside as a barred spiral, walk among the nearby stars with thei
 constellations come apart as you travel. This phase also fixes the trackpad "snap back" bug you reported and adds
 automatic resolution scaling for smoother frame rates on the Earth and terrain views.
 
-**Live site:** https://gcvillar9-bit.github.io/my-third-repo/
+**Live site:** https://gcvillar9-bit.github.io/cosmos/
 
 The site updates once the Phase 4 pull request is merged into `main` (the deploy runs automatically). It needs a
 browser with WebGL2. Open a link and give it a few seconds for data to arrive.
 
 ## Black holes
 
-| Link                                                                                    | What to look for                                                                                                                                                                                                                                                         |
-| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Sgr A\*, up close](https://gcvillar9-bit.github.io/my-third-repo/#b=sgra-lensing)      | The black hole at the centre of our Galaxy, seen from 26 times its horizon size. The black shadow, a thin bright photon ring around it, and the disk bent over the top and under the bottom. One side of the disk is brighter and bluer: that gas is coming towards you. |
-| [S2 at its closest](https://gcvillar9-bit.github.io/my-third-repo/#b=sgra-s2-periapsis) | 19 May 2018: the star S2 whips past Sgr A\* at 120 times the Earth-Sun distance, at almost 3% of the speed of light. Time runs at about one month per second, so you see S2 swing around and its orbit line slowly turn (Einstein's precession).                         |
-| [M87\*'s shadow](https://gcvillar9-bit.github.io/my-third-repo/#b=m87-shadow)           | The first black hole ever photographed (2019), seen almost face-on along our line of sight: a dark centre inside a bright ring, like the Event Horizon Telescope image.                                                                                                  |
-| [Cygnus X-1](https://gcvillar9-bit.github.io/my-third-repo/#b=cygx1-disk)               | The first black hole ever found. A blue supergiant star loses gas in a stream that spirals into a hot disk around the 21-solar-mass hole. (The stream is drawn as an illustration.)                                                                                      |
-| [Gaia BH3](https://gcvillar9-bit.github.io/my-third-repo/#b=gaia-bh3-dormant)           | A quiet black hole with no disk. All you see is a black dot and the stars around it pulled into arcs and doubled images. Drag to look around and watch the stars slide around the edge.                                                                                  |
+| Link                                                                             | What to look for                                                                                                                                                                                                                                                         |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Sgr A\*, up close](https://gcvillar9-bit.github.io/cosmos/#b=sgra-lensing)      | The black hole at the centre of our Galaxy, seen from 26 times its horizon size. The black shadow, a thin bright photon ring around it, and the disk bent over the top and under the bottom. One side of the disk is brighter and bluer: that gas is coming towards you. |
+| [S2 at its closest](https://gcvillar9-bit.github.io/cosmos/#b=sgra-s2-periapsis) | 19 May 2018: the star S2 whips past Sgr A\* at 120 times the Earth-Sun distance, at almost 3% of the speed of light. Time runs at about one month per second, so you see S2 swing around and its orbit line slowly turn (Einstein's precession).                         |
+| [M87\*'s shadow](https://gcvillar9-bit.github.io/cosmos/#b=m87-shadow)           | The first black hole ever photographed (2019), seen almost face-on along our line of sight: a dark centre inside a bright ring, like the Event Horizon Telescope image.                                                                                                  |
+| [Cygnus X-1](https://gcvillar9-bit.github.io/cosmos/#b=cygx1-disk)               | The first black hole ever found. A blue supergiant star loses gas in a stream that spirals into a hot disk around the 21-solar-mass hole. (The stream is drawn as an illustration.)                                                                                      |
+| [Gaia BH3](https://gcvillar9-bit.github.io/cosmos/#b=gaia-bh3-dormant)           | A quiet black hole with no disk. All you see is a black dot and the stars around it pulled into arcs and doubled images. Drag to look around and watch the stars slide around the edge.                                                                                  |
 
 **Black-hole switches.** Open Settings (the gear) and find the **Black holes** group:
 
@@ -32,24 +32,24 @@ browser with WebGL2. Open a link and give it a few seconds for data to arrive.
 
 ## The Milky Way
 
-| Link                                                                                              | What to look for                                                                                                                                                                                                      |
-| ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [From 100,000 parsecs](https://gcvillar9-bit.github.io/my-third-repo/#b=mw-outside-100kpc)        | Our whole Galaxy from far above: a yellow bar in the middle, spiral arms dotted with pink star-forming regions, dark dust lanes, and a cyan ring marking "You are here" (the Sun). Globular clusters float around it. |
-| [Edge-on](https://gcvillar9-bit.github.io/my-third-repo/#b=mw-edge-on)                            | The Galaxy seen from the side: a thin bright disk split by a dark lane of dust, with the bulge in the middle.                                                                                                         |
-| [1,000 parsecs above the Sun](https://gcvillar9-bit.github.io/my-third-repo/#b=mw-above-sun-1kpc) | Looking down at the disk from above: the sky below you glows, the sky above is dark.                                                                                                                                  |
-| [The band from home](https://gcvillar9-bit.github.io/my-third-repo/#b=mw-band-from-earth)         | The Milky Way band towards Sagittarius and the centre of the Galaxy, with its dark dust rifts.                                                                                                                        |
+| Link                                                                                       | What to look for                                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [From 100,000 parsecs](https://gcvillar9-bit.github.io/cosmos/#b=mw-outside-100kpc)        | Our whole Galaxy from far above: a yellow bar in the middle, spiral arms dotted with pink star-forming regions, dark dust lanes, and a cyan ring marking "You are here" (the Sun). Globular clusters float around it. |
+| [Edge-on](https://gcvillar9-bit.github.io/cosmos/#b=mw-edge-on)                            | The Galaxy seen from the side: a thin bright disk split by a dark lane of dust, with the bulge in the middle.                                                                                                         |
+| [1,000 parsecs above the Sun](https://gcvillar9-bit.github.io/cosmos/#b=mw-above-sun-1kpc) | Looking down at the disk from above: the sky below you glows, the sky above is dark.                                                                                                                                  |
+| [The band from home](https://gcvillar9-bit.github.io/cosmos/#b=mw-band-from-earth)         | The Milky Way band towards Sagittarius and the centre of the Galaxy, with its dark dust rifts.                                                                                                                        |
 
 ## Stars, constellations and planets
 
-| Link                                                                                                  | What to look for                                                                                                                                                     |
-| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Orion from Earth](https://gcvillar9-bit.github.io/my-third-repo/#b=orion-lines-from-earth)           | Orion with its stick figure drawn in.                                                                                                                                |
-| [Orion from 200 light-years](https://gcvillar9-bit.github.io/my-third-repo/#b=orion-from-200ly)       | The same stars seen from 200 light-years to the side. The figure falls apart because its stars are at very different distances. The lines still join the real stars. |
-| [The Big Dipper in 100,000 years](https://gcvillar9-bit.github.io/my-third-repo/#b=big-dipper-100kyr) | The date is set 100,000 years ahead. The stars have moved, so the "dipper" has a broken handle and a bent bowl.                                                      |
-| [TRAPPIST-1](https://gcvillar9-bit.github.io/my-third-repo/#b=trappist-1)                             | A small red star with seven Earth-sized planets packed close in. A faint green ring marks the habitable zone, where liquid water could exist.                        |
-| [Proxima Centauri b](https://gcvillar9-bit.github.io/my-third-repo/#b=proxima-b)                      | The nearest star to the Sun and its planet, inside its habitable zone.                                                                                               |
-| [Kepler-186f](https://gcvillar9-bit.github.io/my-third-repo/#b=kepler-186f)                           | The first Earth-sized planet found in a habitable zone.                                                                                                              |
-| [51 Pegasi b](https://gcvillar9-bit.github.io/my-third-repo/#b=51-peg-b)                              | The first planet found around a Sun-like star (Nobel Prize 2019): a "hot Jupiter" racing around its star every 4 days.                                               |
+| Link                                                                                           | What to look for                                                                                                                                                     |
+| ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Orion from Earth](https://gcvillar9-bit.github.io/cosmos/#b=orion-lines-from-earth)           | Orion with its stick figure drawn in.                                                                                                                                |
+| [Orion from 200 light-years](https://gcvillar9-bit.github.io/cosmos/#b=orion-from-200ly)       | The same stars seen from 200 light-years to the side. The figure falls apart because its stars are at very different distances. The lines still join the real stars. |
+| [The Big Dipper in 100,000 years](https://gcvillar9-bit.github.io/cosmos/#b=big-dipper-100kyr) | The date is set 100,000 years ahead. The stars have moved, so the "dipper" has a broken handle and a bent bowl.                                                      |
+| [TRAPPIST-1](https://gcvillar9-bit.github.io/cosmos/#b=trappist-1)                             | A small red star with seven Earth-sized planets packed close in. A faint green ring marks the habitable zone, where liquid water could exist.                        |
+| [Proxima Centauri b](https://gcvillar9-bit.github.io/cosmos/#b=proxima-b)                      | The nearest star to the Sun and its planet, inside its habitable zone.                                                                                               |
+| [Kepler-186f](https://gcvillar9-bit.github.io/cosmos/#b=kepler-186f)                           | The first Earth-sized planet found in a habitable zone.                                                                                                              |
+| [51 Pegasi b](https://gcvillar9-bit.github.io/cosmos/#b=51-peg-b)                              | The first planet found around a Sun-like star (Nobel Prize 2019): a "hot Jupiter" racing around its star every 4 days.                                               |
 
 Planet looks are an **artist's impression** (the info card says so). Their sizes and orbits come from the catalogue
 of more than 5,000 known planets. Press `/` and type a star or planet name to fly to any of them. Fly to within about
@@ -64,7 +64,7 @@ lines". The three constellation links switch them on by themselves.
 
 - **S2's orbit:** the S2 link already runs at about a month per second. Press `.` once or twice to watch whole 16-year
   orbits. The orbit line turns a little each lap: that is the precession Einstein predicted, measured in 2020.
-- **The Big Dipper over 100,000 years:** start from [Orion from Earth](https://gcvillar9-bit.github.io/my-third-repo/#b=orion-lines-from-earth)
+- **The Big Dipper over 100,000 years:** start from [Orion from Earth](https://gcvillar9-bit.github.io/cosmos/#b=orion-lines-from-earth)
   or any night-sky view and press `.` until the rate reads about 100 billion times (1e11). 100,000 years then pass
   in about half a minute and every constellation slowly changes shape. Press `N` to come back to today.
 
@@ -80,7 +80,7 @@ lines". The three constellation links switch them on by themselves.
   medium and ultra no longer draw more terrain detail than the screen can show. These gains come from counting the
   work, not from timing a real laptop, so please test again on yours.
 - **Checking fps:** add `?perf=1` before the `#`, for example
-  https://gcvillar9-bit.github.io/my-third-repo/?perf=1#b=sgra-lensing . It shows frames per second, GPU time and
+  https://gcvillar9-bit.github.io/cosmos/?perf=1#b=sgra-lensing . It shows frames per second, GPU time and
   the current resolution scale. Please try `earth-dawn-400km`, `apollo11-2m` (walking on the Moon), `sgra-lensing`
   and `mw-outside-100kpc` on medium, and tell us anything under 60 fps.
 
