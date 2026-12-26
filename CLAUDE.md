@@ -1,6 +1,6 @@
 # Cosmos: agent guide
 
-Static browser app (three.js WebGL2, Vite, TypeScript) for flying through a realistic universe, from planet surfaces to the cosmic web. Source of truth: `docs/DESIGN.md` (read only the sections your brief names). Contracts: `src/core/contracts.ts` + `docs/CONTRACTS.md`. Live site: https://gcvillar9-bit.github.io/my-third-repo/
+Static browser app (three.js WebGL2, Vite, TypeScript) for flying through a realistic universe, from planet surfaces to the cosmic web. Source of truth: `docs/DESIGN.md` (read only the sections your brief names). Contracts: `src/core/contracts.ts` + `docs/CONTRACTS.md`. Live site: https://gcvillar9-bit.github.io/cosmos/
 
 ## Commands (pnpm only, Node 22)
 
@@ -30,7 +30,7 @@ Static browser app (three.js WebGL2, Vite, TypeScript) for flying through a real
 - **Light:** shaders output `L[cd/m²] * uExposure` (pre-exposure). Use the shared uniforms from `render.uniforms`.
 - **GLSL:** separate `.glsl` files imported with `?raw`.
 - **Curved meshes:** flat facets sag below a sphere (1-2 km on a planet). Anything drawn as a faceted sphere or shell that writes depth must slide its fragments onto the true surface with `src/render/chunks/facet.glsl` (`FACET_GLSL`), or the mesh grid shows through the atmosphere.
-- **Assets:** never hard-code `/` URLs. Use `assets.url('data/<m>/x.bin')` or `import.meta.env.BASE_URL + 'data/...'`. The site is served from `/my-third-repo/`, and the base can be overridden with env `BASE`.
+- **Assets:** never hard-code `/` URLs. Use `assets.url('data/<m>/x.bin')` or `import.meta.env.BASE_URL + 'data/...'`. The site is served from `/cosmos/`, and the base can be overridden with env `BASE`.
 - **Workers:** `new Worker(new URL('./x.worker.ts', import.meta.url), { type: 'module' })` with comlink `expose`.
 - **Hand-entered numbers:** keep them in JSON rows with a `source` field. Show uncertain values as `approximate` in the UI.
 - **Types:** with both DOM and Node types in tests, store timer ids as `ReturnType<typeof setTimeout>`.
@@ -38,7 +38,7 @@ Static browser app (three.js WebGL2, Vite, TypeScript) for flying through a real
 
 ## E2E rules
 
-- Always 480x270 on potato: `page.goto('?test=1&q=potato&b=<bookmark>')`. The URL is relative and must have no leading `/`, so it resolves under `/my-third-repo/`.
+- Always 480x270 on potato: `page.goto('?test=1&q=potato&b=<bookmark>')`. The URL is relative and must have no leading `/`, so it resolves under `/cosmos/`.
 - Flow: `await __universe.ready()`, then `renderFrames(4)`, then screenshot to `artifacts/<module>/<bookmark>.png`. rAF is off in test mode.
 - Assert semantic pixel probes (`probe`), `errors()` empty and `stats()` budgets. Never golden images.
 - At most 4 bookmarks per spec, 120 s per test. Read at most 6 screenshots per package.

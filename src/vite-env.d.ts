@@ -7,6 +7,6 @@ declare module '*.glsl?raw' {
 }
 
 interface ImportMetaEnv {
-  /** Public base path, e.g. '/my-third-repo/'. Prefix every runtime asset URL with it. */
+  /** Public base path, e.g. '/cosmos/'. Prefix every runtime asset URL with it. */
   readonly BASE_URL: string;
 }

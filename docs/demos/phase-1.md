@@ -4,7 +4,7 @@ Phase 1 builds the foundation: a camera that can travel from metres to light-yea
 exposed renderer, the real Solar System (42 bodies at their true positions for the chosen date), 119,625 real stars
 and the Milky Way glow, plus search, info cards, a time bar and shareable links.
 
-**Live site:** https://gcvillar9-bit.github.io/my-third-repo/
+**Live site:** https://gcvillar9-bit.github.io/cosmos/
 
 The site updates once the Phase 1 pull request is merged into `main` (the deploy runs automatically). It needs a
 browser with WebGL2 (any recent Chrome, Edge, Firefox or Safari). On first load you start above Earth's dawn
@@ -14,18 +14,18 @@ terminator at the current date and time.
 
 Open a link, wait a moment for the textures, then look around (drag with the mouse).
 
-| Link                                                                                               | What to look for                                                                                                                                             |
-| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Earth now](https://gcvillar9-bit.github.io/my-third-repo/#b=earth-now)                            | Earth with clouds on its sunlit side and the dawn line across the middle; the Sun glints off the oceans. Time is "now", so the lit continents match reality. |
-| [Moon](https://gcvillar9-bit.github.io/my-third-repo/#b=moon)                                      | Grey, airless Moon: craters and maria with flat, dust-like lighting (no limb darkening as on Earth).                                                         |
-| [Mars](https://gcvillar9-bit.github.io/my-third-repo/#b=mars)                                      | The red planet with its dark plains, polar cap and the Valles Marineris canyon.                                                                              |
-| [Jupiter and its moons](https://gcvillar9-bit.github.io/my-third-repo/#b=jupiter-moons)            | Jupiter deliberately over-exposed in the centre so its moons show up as faint points on their orbit rings.                                                   |
-| [Saturn](https://gcvillar9-bit.github.io/my-third-repo/#b=saturn)                                  | Saturn with its rings at their true size and tilt for the date; the planet's shadow falls on the rings.                                                      |
-| [Titan](https://gcvillar9-bit.github.io/my-third-repo/#b=titan)                                    | Saturn's largest moon: a hazy orange ball.                                                                                                                   |
-| [Pluto](https://gcvillar9-bit.github.io/my-third-repo/#b=pluto)                                    | Pluto, 40 times farther from the Sun than Earth: the light is much dimmer, so the view is exposed longer.                                                    |
-| [Solar System overview](https://gcvillar9-bit.github.io/my-third-repo/#b=solar-system-overview)    | The Sun as a brilliant point with the planets' orbits (blue) and the dwarf planets' orbits (brown) around it.                                                |
-| [Orion from Earth](https://gcvillar9-bit.github.io/my-third-repo/#b=orion-from-earth)              | The constellation Orion: orange Betelgeuse upper left, blue-white Rigel lower right, the three belt stars between them.                                      |
-| [The Sun from Alpha Centauri](https://gcvillar9-bit.github.io/my-third-repo/#b=sun-from-alpha-cen) | From our nearest neighbouring star, the Sun is just a bright star in Cassiopeia (the "W" shape).                                                             |
+| Link                                                                                        | What to look for                                                                                                                                             |
+| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Earth now](https://gcvillar9-bit.github.io/cosmos/#b=earth-now)                            | Earth with clouds on its sunlit side and the dawn line across the middle; the Sun glints off the oceans. Time is "now", so the lit continents match reality. |
+| [Moon](https://gcvillar9-bit.github.io/cosmos/#b=moon)                                      | Grey, airless Moon: craters and maria with flat, dust-like lighting (no limb darkening as on Earth).                                                         |
+| [Mars](https://gcvillar9-bit.github.io/cosmos/#b=mars)                                      | The red planet with its dark plains, polar cap and the Valles Marineris canyon.                                                                              |
+| [Jupiter and its moons](https://gcvillar9-bit.github.io/cosmos/#b=jupiter-moons)            | Jupiter deliberately over-exposed in the centre so its moons show up as faint points on their orbit rings.                                                   |
+| [Saturn](https://gcvillar9-bit.github.io/cosmos/#b=saturn)                                  | Saturn with its rings at their true size and tilt for the date; the planet's shadow falls on the rings.                                                      |
+| [Titan](https://gcvillar9-bit.github.io/cosmos/#b=titan)                                    | Saturn's largest moon: a hazy orange ball.                                                                                                                   |
+| [Pluto](https://gcvillar9-bit.github.io/cosmos/#b=pluto)                                    | Pluto, 40 times farther from the Sun than Earth: the light is much dimmer, so the view is exposed longer.                                                    |
+| [Solar System overview](https://gcvillar9-bit.github.io/cosmos/#b=solar-system-overview)    | The Sun as a brilliant point with the planets' orbits (blue) and the dwarf planets' orbits (brown) around it.                                                |
+| [Orion from Earth](https://gcvillar9-bit.github.io/cosmos/#b=orion-from-earth)              | The constellation Orion: orange Betelgeuse upper left, blue-white Rigel lower right, the three belt stars between them.                                      |
+| [The Sun from Alpha Centauri](https://gcvillar9-bit.github.io/cosmos/#b=sun-from-alpha-cen) | From our nearest neighbouring star, the Sun is just a bright star in Cassiopeia (the "W" shape).                                                             |
 
 Every planet and major moon also has its own view: replace the end of the link with `#b=` plus its name in lower
 case, for example `#b=io`, `#b=europa`, `#b=ganymede`, `#b=callisto`, `#b=enceladus`, `#b=triton`, `#b=charon`,
@@ -49,7 +49,7 @@ case, for example `#b=io`, `#b=europa`, `#b=ganymede`, `#b=callisto`, `#b=encela
 
 ## Checking performance
 
-Add `?perf=1` before the `#`, for example https://gcvillar9-bit.github.io/my-third-repo/?perf=1#b=saturn . A small
+Add `?perf=1` before the `#`, for example https://gcvillar9-bit.github.io/cosmos/?perf=1#b=saturn . A small
 panel shows frames per second and GPU time. `?q=low` or `?q=high` picks a lower or higher quality preset (the
 settings panel, the gear button, does the same).
 

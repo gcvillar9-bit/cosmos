@@ -8,7 +8,7 @@ test('boot renders a WebGL2 frame without errors', { tag: '@smoke' }, async ({ p
   });
   page.on('pageerror', (err) => problems.push(`pageerror: ${err.message}`));
 
-  // Relative URL: resolves against baseURL (http://127.0.0.1:<port>/my-third-repo/).
+  // Relative URL: resolves against baseURL (http://127.0.0.1:<port>/cosmos/).
   await page.goto('?test=1&q=potato');
   await page.waitForFunction(() => window.__universe !== undefined);
   await page.evaluate(() => window.__universe!.ready());

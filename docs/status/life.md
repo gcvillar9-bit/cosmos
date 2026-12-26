@@ -1,6 +1,6 @@
 # Life through time (Phase 2) status
 
-Work: `claude/eloquent-meitner-tqq1zc` (PR gcvillar9-bit/my-third-repo#12). Docs: `docs/modules/life.md`.
+Work: `claude/eloquent-meitner-tqq1zc` (PR gcvillar9-bit/cosmos#12). Docs: `docs/modules/life.md`.
 
 ## Done
 

@@ -1,6 +1,6 @@
 # Cities through history (Phase 3) status
 
-Work: `claude/eloquent-meitner-tqq1zc` (PR gcvillar9-bit/my-third-repo#12). Docs: `docs/modules/cities.md`.
+Work: `claude/eloquent-meitner-tqq1zc` (PR gcvillar9-bit/cosmos#12). Docs: `docs/modules/cities.md`.
 
 ## Done
 

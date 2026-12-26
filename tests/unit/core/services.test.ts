@@ -96,8 +96,8 @@ describe('WorkerPool', () => {
 
 describe('assets', () => {
   it('prefixes BASE_URL and leaves absolute URLs alone', () => {
-    expect(joinBase('/my-third-repo/', 'data/stars/stars.bin')).toBe('/my-third-repo/data/stars/stars.bin');
-    expect(joinBase('/my-third-repo', '/data/x.json')).toBe('/my-third-repo/data/x.json');
+    expect(joinBase('/cosmos/', 'data/stars/stars.bin')).toBe('/cosmos/data/stars/stars.bin');
+    expect(joinBase('/cosmos', '/data/x.json')).toBe('/cosmos/data/x.json');
     expect(joinBase('/b/', 'https://example.org/x.png')).toBe('https://example.org/x.png');
     expect(joinBase('/b/', 'data:,x')).toBe('data:,x');
   });

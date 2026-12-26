@@ -5,14 +5,14 @@
 >   - Never push `main`.
 >   - Each phase ends with a pull request into `main`. The project owner merges it, and `deploy.yml` then publishes to GitHub Pages.
 >   - Where the text below says "push `main`", read "push `claude/dazzling-bohr-oq7go0`".
-> - **GitHub Pages** is already enabled, with Source set to GitHub Actions. The site is `https://gcvillar9-bit.github.io/my-third-repo/`.
+> - **GitHub Pages** is already enabled, with Source set to GitHub Actions. The site is `https://gcvillar9-bit.github.io/cosmos/`.
 > - **Parallel work:** the orchestrator's workflow creates the worktrees. Implementers create branch `p<N>-<pkg>` inside their worktree, commit there and never push. The merge and integrator steps then merge into `claude/dazzling-bohr-oq7go0` and push that branch.
 > - **Budget priority:** if a phase runs over plan, cut Phase 3 items before Phase 4 items. Sgr A\* (black-hole lensing, disk and S-stars) has top priority and is never cut.
 > - **Dollar figures** below are the original planning estimates. The live budget is tracked by the orchestrator.
 
 
-**Repo:** `gcvillar9-bit/my-third-repo`. It is currently empty apart from README.md and `.gitattributes` with `* text=auto`.
-**Live URL after Phase 1:** `https://gcvillar9-bit.github.io/my-third-repo/`
+**Repo:** `gcvillar9-bit/cosmos`. It is currently empty apart from README.md and `.gitattributes` with `* text=auto`.
+**Live URL after Phase 1:** `https://gcvillar9-bit.github.io/cosmos/`
 **Builder:** AI coding agents, at most 2 running at once.
 **Budget:** USD 190 planned plus a USD 50 reserve, totalling USD 240.
 
@@ -433,7 +433,7 @@ Orchestration overhead is included in each phase. Every integrator also applies 
 
 **P1-W0 scaffold delivers:**
 - All dependencies pinned.
-- Vite with `base` taken from `GITHUB_REPOSITORY` (`/my-third-repo/`), `?raw` GLSL imports and ES workers.
+- Vite with `base` taken from `GITHUB_REPOSITORY` (`/cosmos/`), `?raw` GLSL imports and ES workers.
 - Playwright: `/opt/pw-browsers` locally, SwiftShader args, 480×270, 1 worker, 120 s timeout, `webServer` running `vite preview --port $E2E_PORT`.
 - The full contracts file plus `CONTRACTS.md`.
 - `ci.yml` and `deploy.yml`.
@@ -844,13 +844,13 @@ Orchestration overhead is included in each phase. Every integrator also applies 
 2. Launch at most 2 agents with briefs built from the template in section 3.6.
 3. Wait for both. Then launch the next wave. A reviewer may run alongside a W2 implementer.
 4. The integrator merges with `--no-ff`, runs the full suites, builds the contact sheet, pushes `main`, and confirms the deploy.
-5. Write `docs/demos/phase-N.md`. It contains a bookmark link list (`https://gcvillar9-bit.github.io/my-third-repo/#b=<id>`), what to look at, the `?perf=1` check, and known gaps.
+5. Write `docs/demos/phase-N.md`. It contains a bookmark link list (`https://gcvillar9-bit.github.io/cosmos/#b=<id>`), what to look at, the `?perf=1` check, and known gaps.
 6. **Pause.** The user checks real spend and replies with feedback (at most 5 fixes). The orchestrator applies the spend gate, then starts the next phase.
 
 ### Critical files for implementation
-- `/home/user/my-third-repo/src/core/contracts.ts`
-- `/home/user/my-third-repo/src/core/frames.ts`
-- `/home/user/my-third-repo/src/render/renderer.ts` (plus `src/render/chunks/depth.glsl` and `rte.glsl`)
-- `/home/user/my-third-repo/CLAUDE.md`
-- `/home/user/my-third-repo/tools/fetch-assets.mjs` (plus `assets/manifest/*.json`)
-- `/home/user/my-third-repo/.github/workflows/deploy.yml`
+- `/home/user/cosmos/src/core/contracts.ts`
+- `/home/user/cosmos/src/core/frames.ts`
+- `/home/user/cosmos/src/render/renderer.ts` (plus `src/render/chunks/depth.glsl` and `rte.glsl`)
+- `/home/user/cosmos/CLAUDE.md`
+- `/home/user/cosmos/tools/fetch-assets.mjs` (plus `assets/manifest/*.json`)
+- `/home/user/cosmos/.github/workflows/deploy.yml`

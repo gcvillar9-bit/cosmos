@@ -1,6 +1,6 @@
 # Modern Earth near the ground (Phase 4) status
 
-Work: `claude/eloquent-meitner-tqq1zc` (PR gcvillar9-bit/my-third-repo#12).
+Work: `claude/eloquent-meitner-tqq1zc` (PR gcvillar9-bit/cosmos#12).
 
 ## Done
 
